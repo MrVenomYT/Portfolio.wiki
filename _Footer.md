@@ -1,0 +1,1 @@
+Copyright & All Rights are reserved by [Muhammad Hasil](https://www.ihasil.xyz)
